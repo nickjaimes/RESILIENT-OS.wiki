@@ -2,10 +2,6 @@ ResilientOS: The Seven-Layer Operating System for Wise Systems 🌊🔥🌍
 
 "Intelligence builds power. Wisdom decides whether power should be used at all."
 
-https://img.shields.io/badge/Rust-1.65%2B-orange.svg
-https://img.shields.io/badge/License-Seven_Principles-blue.svg
-https://img.shields.io/github/actions/workflow/status/resilient-os/core/rust.yml
-https://img.shields.io/badge/docs-whitepaper-brightgreen
 
 Overview 🔭
 
